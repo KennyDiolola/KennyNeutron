@@ -7,7 +7,7 @@
     <h2>GitHub Profile Trophies </h2>
     <!-- one row of 8 trophies to halve the height -->
     <img
-      src="https://github-profile-trophy.vercel.app/?username=KennyNeutron&column=8&row=1&theme=onestar"
+      src="https://github-profile-trophy-unserori.vercel.app/?username=KennyNeutron&column=8&row=1&theme=onestar"
       width="1000"
       alt="GitHub Trophy Stats"
     />
