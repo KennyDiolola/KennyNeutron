@@ -7,7 +7,7 @@
     <h2>GitHub Profile Trophies </h2>
     <!-- one row of 8 trophies to halve the height -->
     <img
-      src="https://github-profile-trophy-e8lb63f54-ryo-ma-s-team.vercel.app/?username=KennyNeutron&column=8&row=1&theme=onestar"
+      src="https://github-profile-trophy.vercel.app/?username=KennyNeutron&column=8&row=1&theme=onestar"
       width="1000"
       alt="GitHub Trophy Stats"
     />
@@ -29,7 +29,7 @@
       <!-- Contributions / streak -->
     <div>
       <img
-        src="https://github-readme-streak-stats-vijaypur.vercel.app?user=KennyNeutron&theme=highcontrast&card_width=495&card_height=200&border_radius=6"
+        src="https://streak-stats.demolab.com?user=KennyNeutron&theme=highcontrast&card_width=495&card_height=200&border_radius=6"
         width="500"
         alt="GitHub Streak"
       />
